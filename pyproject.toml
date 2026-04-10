@@ -1,0 +1,15 @@
+[project]
+name = "playwright-stealth-mcp"
+version = "0.1.0"
+description = "Headless Brave browser with anti-detection, fingerprint spoofing, and human-like interaction patterns"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.1",
+    "mcp-server>=0.1.4",
+    "playwright-stealth>=2.0.2",
+    "uvicorn>=0.41.0",
+]
+
+[project.scripts]
+playwright-stealth-mcp = "main:mcp"
