@@ -1,10 +1,87 @@
 # Python-generated files
 __pycache__/
 *.py[oc]
+*.so
+.Python
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
+*.egg
+.eggs/
 
 # Virtual environments
-.venv
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+
+# Testing & Coverage
+.coverage
+.coverage.*
+.pytest_cache/
+.hypothesis/
+htmlcov/
+*.cover
+.tox/
+
+# Playwright & Browser
+.playwright/
+browser_cache/
+brave_profile/
+brave_stealth_profile/
+downloads/
+*.log
+
+# Uvicorn & MCP
+*.pid
+.uvicorn.sock
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+tmp/
+temp/
+
+# Lock files (optional — uncomment to version control)
+# uv.lock
+# poetry.lock
+
+# Data & Artifacts
+data/
+logs/
+artifacts/
+*.sqlite
+*.db
